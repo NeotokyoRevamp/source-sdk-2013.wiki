@@ -68,7 +68,7 @@ Weapon loadouts are unlocked as follows:
 	<tr>
 		<td>10</td>
 		<td>Sergeant</td>
-		<td>Highest tier.</td>
+		<td>Second rank-up.</td>
 	</tr>
 	<tr>
 		<td>20</td>
