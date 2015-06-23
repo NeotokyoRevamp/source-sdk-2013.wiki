@@ -35,9 +35,12 @@
 **Main menu**:
 It can be exactly the same for now, no problem. Same background, same font (if necessary).
 
-**Game mechanics:** 
+***
 
+**Game mechanics:** 
 * Capture the ghost only. 
+
+***
 
 **Maps:** the reference maps we'll be working on first will be
 * nt_subsurface_ctg 
@@ -45,26 +48,38 @@ It can be exactly the same for now, no problem. Same background, same font (if n
 
 See if we can decompile and recompile for SDK2013 and have too many missing elements or anything really broken.
 
+***
 **Materials:** keep everything in place.
-
+***
 **Player Models:** keep everything in place.
-
+***
 **Weapon models:** keep everything in place.
-
+***
 **Sounds effects:** keep everything in place.
-
+***
 **Team selection menu:** keep everything in place.
-
+***
 **Class selection menu** keep everything in place.
-
+***
 **Weapon selection menu** keep everything in place.
+***
+**Class abilities**:
+* Recon: add invisibility
+* Recon: add super jump 
+* Recon: add night vision (shader?)
+* Assault: add invisibility 
+* Assault: add sprinting
+* Assault: add motion vision (shader!)
+* Support: add armor? (for future flexibility, would be nice to have the armor break down in tiny pieces) 
+* Support: add thermo-optic vision (shader!) 
 
-**Most obvious bug fixes:**
-* 
+***
 
 **Game mechanics to be worked on**
 * Bunny hopping for Recons
 * Higher friction after sprinting, less sliding after a power jump
+
+***
 
 **HUD**: 
 * Keep the same layout and looks for now. 
@@ -73,16 +88,19 @@ See if we can decompile and recompile for SDK2013 and have too many missing elem
 * Switch the default crosshair for a custom one made
 * Scoreboard: just keep the default one for now, whatever.
 
-** General features to be added / kept **
+***
+
+**General features to be added / kept**
 * logo spray
 * Auxiliary power for every classes (we won't use it for support just now)
 * Voice chat support, making sure it doesn't make SourceMod crash the server
 
+***
 
 **Server:**
 * make a Linux build along the Windows build.
 
-
+***
 
 
 
@@ -91,13 +109,28 @@ See if we can decompile and recompile for SDK2013 and have too many missing elem
 **Main menu**: 
 * Add customization menu for crosshair, custom player model selection, custom weapon model selection?
 
+***
+
 **Map design**: 
 * rework maps and add physics based / destructible elements (modifying existing props to make them more dynamic). 
+* fix out of bound glitches in most maps
+* fix memory leaks
+* ...
+
+***
 
 **Game mechanics:** Death match.
 
+***
 
 ## 3. Late phase, long term scope: 
+
+**Map design**: 
+* remake most maps with new custom assets
+* rework layouts for better game flow
+* rework lighting and weather effects, add fog effect, etc. 
+
+***
 
 **Game mechanics:** Custom mode (in which rules could be scripted easily through LUA scripts if possible). 
 
