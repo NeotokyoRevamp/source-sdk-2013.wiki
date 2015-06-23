@@ -10,5 +10,6 @@
 * Lean toward prettier graphics, better shadows, improved shaders, higher resolution textures and more detailed player and weapon models
 * Benefit from improved "netcode"
 * Limit exploits and cheating tools as best as possible
+* Eventually have both client and server builds available for Linux
 * Hopefully have a Steam store page and ultimately
 * Never go back to Neotokyo. 
