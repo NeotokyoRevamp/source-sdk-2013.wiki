@@ -43,6 +43,7 @@ It can be exactly the same for now, no problem. Same background, same font (if n
 * nt_rise_ctg
 
 See if we can decompile and recompile for SDK2013 and have too many missing elements or anything really broken.
+Limit the number of ghost spawns to 3, preferably (to be done on map to map basis).
 
 **Materials:** keep everything in place.
 
@@ -71,28 +72,58 @@ See if we can decompile and recompile for SDK2013 and have too many missing elem
 
 
 **Game mechanics to be worked on**
-* Bunny hopping for Recons
-* Higher friction after sprinting, less sliding after a power jump
-
+* Bunny hopping for Recons.
+* Higher friction after sprinting, less sliding after a power jump.
+* Replicate player movement speed.
+* Replicate jump height.
+* Replicate weapon damage values and bullet spread for each weapon. Would be nice to tweak some things like Snilah mentioned (Jitte Silenced could be changed for a forced burst fire, etc.) We need flexibility for tuning this over time.
 
 
 **HUD**: 
 * Keep the same layout and looks for now. 
 * We can get rid of squads, the general consensus is that they are useless. 
-* Remove the red icon warning when aiming at a team mate
-* Switch the default crosshair for a custom one made
+* Remove the red icon warning when aiming at a team mate.
+* Switch the default crosshair for a custom one made.
 * Scoreboard: just keep the default one for now, whatever.
 
 
 
-**General features to be added / kept**
-* logo spray
-* Auxiliary power for every classes (we won't use it for support just now)
-* Voice chat support, making sure it doesn't make SourceMod crash the server
+**General bug fixes and features to be added:**
+
+* Auxiliary power for every classes (we won't use it for support just now).
+
+* Voice chat support, making sure it doesn't make SourceMod crash the server.
+
+* Make the pickup area for weapon smaller, preferably super small too.
+
+* Make gibs disappear as late as possible once on the floor.
+
+* Make weapons AND grenades persistent during the whole round.
+
+* Armed grenades which have not been thrown explode if the carrier dies.
+
+* Rework maps to allow for more bug fixes, have to either contact original author to get the VMF file or recompile them ourselves.
+
+* Tweak props to make them destructible / penetrable / affected by physics (not drilled into the ground, like the ground sign on nt_pissalley_ctg for instance).
+
+* Make blood decals last as long as possible (world AND player models).
+
+* Change the voice icon for a less obvious one (should be less noticeable if alltalk is on for example).
+
+* Keep the logo spray feature available for everyone.
+
+* Fix the quick switch exploit which makes it easy to consecutively quick fire with the SRS.
+
+* Smoke on top of bullet hole decals on certain wall types.
+
+* First person death camera, fading to black + HL2 combine death sound on top consistently. 
+
+* First person spectator mode.
+
 
 
 **Server:**
-* make a Linux build along the Windows build.
+* Make a native Linux build along the Windows build.
 
 
 
