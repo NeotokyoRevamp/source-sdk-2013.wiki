@@ -89,37 +89,19 @@ Limit the number of ghost spawns to 3, preferably (to be done on map to map basi
 
 
 **General bug fixes and features to be added:**
-
 * Auxiliary power for every classes (we won't use it for support just now).
-
 * Voice chat support, making sure it doesn't make SourceMod crash the server.
-
 * Make the pickup area for weapon smaller, preferably super small too.
-
 * Make gibs disappear as late as possible once on the floor.
-
 * Make weapons AND grenades persistent during the whole round.
-
 * Armed grenades which have not been thrown explode if the carrier dies.
-
-* Rework maps to allow for more bug fixes, have to either contact original author to get the VMF file or recompile them ourselves.
-
-* Tweak props to make them destructible / penetrable / affected by physics (not drilled into the ground, like the ground sign on nt_pissalley_ctg for instance).
-
 * Make blood decals last as long as possible (world AND player models).
-
 * Change the voice icon for a less obvious one (should be less noticeable if alltalk is on for example).
-
 * Keep the logo spray feature available for everyone.
-
 * Fix the quick switch exploit which makes it easy to consecutively quick fire with the SRS.
-
 * Smoke on top of bullet hole decals on certain wall types.
-
 * First person death camera, fading to black + HL2 combine death sound on top consistently. 
-
 * First person spectator mode.
-
 
 
 **Server:**
@@ -136,17 +118,17 @@ Limit the number of ghost spawns to 3, preferably (to be done on map to map basi
 
 
 
-**Map design**: 
-* rework maps and add physics based / destructible elements (modifying existing props to make them more dynamic). 
-* fix out of bound glitches in most maps
-* fix memory leaks
-* ...
+**Maps**: 
+* Rework maps to allow for more bug fixes, have to either contact original author to get the VMF file or recompile them ourselves.
+* Tweak props to make them destructible / penetrable / affected by physics (ground market signs on nt_pissalley_ctg for instance).
+* Fix out of bound glitches in most maps.
+* Fix memory leaks and frame rate drops.
 
 
+**Game mechanics:** new Deathmatch mode?
 
-**Game mechanics:** Death match.
-
-
+**Linux build:**
+* Build a native Linux server and client
 
 ## 3. Late phase, long term scope: 
 
@@ -155,13 +137,4 @@ Limit the number of ghost spawns to 3, preferably (to be done on map to map basi
 * rework layouts for better game flow
 * rework lighting and weather effects, add fog effect, etc. 
 
-
-
-**Game mechanics:** Custom mode (in which rules could be scripted easily through LUA scripts if possible). 
-
-
-
-
-
-
-
+**Game mechanics:** New modes, Custom mode (in which rules could be scripted easily through LUA scripts if possible). 
