@@ -126,9 +126,12 @@ Limit the number of ghost spawns to 3, preferably (to be done on map to map basi
 * Tweak props to make them destructible / penetrable / affected by physics (ground market signs on nt_pissalley_ctg for instance).
 * Fix out of bound glitches in most maps.
 * Fix memory leaks and frame rate drops.
+* Change source code so that the capture zone is a physical entity on which the ghost must be "plugged-in", instead of an area. 
 
 
-**Game mechanics:** new Deathmatch mode?
+**Game mechanics:**
+* New Deathmatch and Team Deathmatch modes?
+* Assaults sprinting drains AUX power more slowly, and motion vision drains AUX power. 
 
 **Linux build:**
 * Build a native Linux server and client
