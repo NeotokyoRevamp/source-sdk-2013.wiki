@@ -104,6 +104,7 @@ Limit the number of ghost spawns to 3, preferably (to be done on map to map basi
 * First person spectator mode.
 * Fix step sound effect not being properly muffled when walking, crouching, etc.
 * Add a buzzing noise to jumping (all classes), possibly a special sound for jumping recons (has to trigger while bunny hopping).
+* Add new animation for recons while they're moving through the air.
 * Have weapon recoil decreased slightly when crouching, like in Counter-Strike.
 * Add destructible doors for future map development.
 * Give supports a new third weapon: punches?  (or just give them the knife)
