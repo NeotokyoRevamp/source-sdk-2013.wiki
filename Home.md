@@ -13,3 +13,8 @@
 * Eventually have both client and server builds available for Linux
 * Hopefully have a Steam store page and ultimately
 * Never go back to Neotokyo. 
+
+
+## [Reference GDD](https://github.com/NeotokyoRevamp/source-sdk-2013/wiki/Reference-GDD)
+
+## [Roadmap](https://github.com/NeotokyoRevamp/source-sdk-2013/wiki/Roadmap)
