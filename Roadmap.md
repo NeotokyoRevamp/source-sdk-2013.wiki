@@ -90,17 +90,16 @@ Limit the number of ghost spawns to 3, preferably (to be done on map to map basi
 
 **General bug fixes and features to be added:**
 * Auxiliary power for every classes (we won't use it for support just now).
-* Voice chat support, making sure it doesn't make SourceMod crash the server.
+* Team voice chat support, making sure it doesn't make SourceMod crash the server.
 * Make the pickup area for weapon smaller, preferably super small too.
 * Make gibs disappear as late as possible once on the floor.
 * Make weapons AND grenades persistent during the whole round.
 * Armed grenades which have not been thrown explode if the carrier dies.
 * Make blood decals last as long as possible (world AND player models).
-* Change the voice icon for a less obvious one (should be less noticeable if alltalk is on for example).
 * Keep the logo spray feature available for everyone.
 * Fix the quick switch exploit which makes it easy to consecutively quick fire with the SRS.
-* Smoke on top of bullet hole decals on certain wall types.
-* First person death camera, fading to black + HL2 combine death sound on top consistently. 
+* Smoke effect on impact for most wall types.
+* First person death camera, fading to black + HL2 combine death sound effect. 
 * First person spectator mode.
 * Fix step sound effect not being properly muffled when walking, crouching, etc.
 * Add a buzzing noise to jumping (all classes), possibly a special sound for jumping recons (has to trigger while bunny hopping).
@@ -108,6 +107,9 @@ Limit the number of ghost spawns to 3, preferably (to be done on map to map basi
 * Have weapon recoil decreased slightly when crouching, like in Counter-Strike.
 * Add destructible doors for future map development.
 * Give supports a new third weapon: punches?  (or just give them the knife)
+* Make team markers active by default, light up when transmitting voice.
+* Remove voice icon from above player models and replace it with a light up
+* Rework some weapon animations (knife, some reload animations)
 
 **Server:**
 * Make a native Linux build along the Windows build.
