@@ -42,8 +42,8 @@ It can be exactly the same for now, no problem. Same background, same font (if n
 * nt_subsurface_ctg 
 * nt_rise_ctg
 
-See if we can decompile and recompile for SDK2013 and have too many missing elements or anything really broken.
-Limit the number of ghost spawns to 3, preferably (to be done on map to map basis).
+Maps should be easily portable but will need to be recompiled. Might need the original VMF files for better results, and ask the original authors.
+Limit the number of ghost spawns to 3, preferably (to be done on case by case basis).
 
 **Materials:** keep everything in place.
 
