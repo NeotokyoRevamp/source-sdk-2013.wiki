@@ -149,7 +149,7 @@ At this stage, it's fair to assume we'll have to move to Source 2.
 We could however show what's been accomplished to far to Radi-8 members as a proof of concept and hopefully have their approval to maybe later have a proper Steam store page, which would enable for further development with Steamworks. Which would raise the question of still being completely open-source or not. 
 
 **Map design**: 
-* remake most maps with new custom assets, with alternative file names to keep older ones.
+* remake most maps with new custom assets, with alternative file names to keep older maps intact.
 * rework layouts for better game flow.
 * rework lighting and weather effects, add fog effect, etc. 
 
