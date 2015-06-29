@@ -106,10 +106,10 @@ Limit the number of ghost spawns to 3, preferably (to be done on map to map basi
 * Add new animation for recons while they're moving through the air.
 * Have weapon recoil decreased slightly when crouching, like in Counter-Strike.
 * Add destructible doors for future map development.
-* Give supports a new third weapon: punches?  (or just give them the knife)
+* Give supports a new third weapon: punches?  (or just give them the knife).
 * Make team markers active by default, light up when transmitting voice.
-* Remove voice icon from above player models and replace it with a light up
-* Rework some weapon animations (knife, some reload animations)
+* Remove voice icon from above player models and replace it with a light up.
+* Rework some weapon animations (knife, some reload animations).
 
 **Server:**
 * Make a native Linux build along the Windows build.
@@ -124,13 +124,17 @@ Limit the number of ghost spawns to 3, preferably (to be done on map to map basi
 * Add customization menu for crosshair, custom player model selection, custom weapon model selection?
 
 
-
 **Maps**: 
 * Rework maps to allow for more bug fixes, have to either contact original author to get the VMF file or recompile them ourselves.
 * Tweak props to make them destructible / penetrable / affected by physics (ground market signs on nt_pissalley_ctg for instance).
 * Fix out of bound glitches in most maps.
 * Fix memory leaks and frame rate drops.
 * Change source code so that the capture zone is a physical entity on which the ghost must be "plugged-in", instead of an area. 
+* Add HDR.
+
+**Materials**:
+* Remove nonsensical japanese signs for more plausible ones. 
+* Rework some textures for higher fidelity.
 
 
 **Game mechanics:**
@@ -145,8 +149,10 @@ At this stage, it's fair to assume we'll have to move to Source 2.
 We could however show what's been accomplished to far to Radi-8 members as a proof of concept and hopefully have their approval to maybe later have a proper Steam store page, which would enable for further development with Steamworks. Which would raise the question of still being completely open-source or not. 
 
 **Map design**: 
-* remake most maps with new custom assets
-* rework layouts for better game flow
+* remake most maps with new custom assets, with alternative file names to keep older ones.
+* rework layouts for better game flow.
 * rework lighting and weather effects, add fog effect, etc. 
 
-**Game mechanics:** New modes, Custom mode (in which rules could be scripted easily through LUA scripts if possible). 
+**Game mechanics:** 
+* New modes: VIP, Capture points.
+* Custom mode (in which rules could be scripted easily through LUA scripts if possible)?
