@@ -63,12 +63,12 @@ Limit the number of ghost spawns to 3, preferably (to be done on case by case ba
 **Class abilities**:
 * Recon: add invisibility
 * Recon: add super jump 
-* Recon: add night vision (shader?)
+* Recon: add night vision (shader)
 * Assault: add invisibility 
 * Assault: add sprinting
-* Assault: add motion vision (shader!)
+* Assault: add motion vision (shader)
 * Support: add armor? (for future flexibility, would be nice to have the armor break down in tiny pieces) 
-* Support: add thermo-optic vision (shader!) 
+* Support: add thermo-optic vision (shader) 
 
 
 **Game mechanics to be worked on**
@@ -76,7 +76,6 @@ Limit the number of ghost spawns to 3, preferably (to be done on case by case ba
 * Higher friction after sprinting, less sliding after a power jump.
 * Replicate player movement speed.
 * Replicate jump height.
-* Replicate weapon damage values and bullet spread for each weapon. Would be nice to tweak some things like Snilah mentioned (Jitte Silenced could be changed for a forced burst fire, etc.) We need flexibility for tuning this over time.
 
 
 **HUD**: 
@@ -110,6 +109,7 @@ Limit the number of ghost spawns to 3, preferably (to be done on case by case ba
 * Make team markers active by default, light up when transmitting voice.
 * Remove voice icon from above player models and replace it with a light up.
 * Rework some weapon animations (knife, some reload animations).
+* Option to disable round-end sound clips. Perhaps a way to customize them easily from the main menu.
 
 **Server:**
 * Make a native Linux build along the Windows build.
